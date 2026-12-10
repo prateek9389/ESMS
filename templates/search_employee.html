@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Employee</title>
+    <style>
+        body{
+            background: linear-gradient(to right, #74ebd5, #acb6e5);    
+        }   
+    </style>
+</head>
+<body>
+    <h1>Search Employee</h1>
+    <form method="POST">
+        <label>Search By:</label>
+        <select name="search_type" required>
+            <option value="ecode">Employee Code</option>
+            <option value="ename">Employee Name</option>
+        </select><br>
+        <label>Search Value:</label>
+        <input type="text" name="search_value" required><br>
+        <input type="submit" value="Search">
+    </form>
+    
+    {% if result %}
+    <h2>Search Results</h2>
+    <table border="1">
+        <tr>
+            <th>ECODE</th>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Designation</th>
+            <th>Pay Level</th>
+            <th>Gender</th>
+            <th>Date of Birth</th>
+            <th>Date of Joining</th>
+            <th>Mobile No.</th>
+            <th>Salary</th>
+        </tr>
+        {% for emp in result %}
+        <tr>
+            <td>{{ emp[0] }}</td>
+            <td>{{ emp[1] }}</td>
+            <td>{{ emp[2] }}</td>
+            <td>{{ emp[3] }}</td>
+            <td>{{ emp[4] }}</td>
+            <td>{{ emp[5] }}</td>
+            <td>{{ emp[6] }}</td>
+            <td>{{ emp[7] }}</td>
+            <td>{{ emp[8] }}</td>
+            <td>{{ emp[12] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% endif %}
+    
+    <a href="/home">Back to Home</a>
+</body>
+</html>

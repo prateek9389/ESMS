@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Employees</title>
+</head>
+<style>
+    body{
+        background: linear-gradient(to right, #74ebd5, #acb6e5);    
+    }   
+</style>
+<body>
+    <h1>Employee List</h1>
+    <div>
+        <table border="1">
+            <tr>
+                <th>ECODE</th>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Designation</th>
+                <th>Pay Level</th>
+                <th>Gender</th>
+                <th>Date of Birth</th>
+                <th>Date of Joining</th>
+                <th>Mobile No.</th>
+                <th>Salary</th>
+            </tr>
+            {% for emp in employees %}
+            <tr>
+                <td>{{ emp[0] }}</td>
+                <td>{{ emp[1] }}</td>
+                <td>{{ emp[2] }}</td>
+                <td>{{ emp[3] }}</td>
+                <td>{{ emp[4] }}</td>
+                <td>{{ emp[5] }}</td>
+                <td>{{ emp[6] }}</td>
+                <td>{{ emp[7] }}</td>
+                <td>{{ emp[8] }}</td>
+                <td>{{ emp[12] }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        <a href="/home">Back to Home</a>
+    </body>
+    </html>

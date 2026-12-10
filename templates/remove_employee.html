@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Remove Employee</title>
+    <style>
+        body{
+            background: linear-gradient(to right, #74ebd5, #acb6e5);    
+        }   
+    </style>
+</head>
+<body>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <div>
+                    {% for category, message in messages %}
+                        <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                            {{ message }}
+                            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        {% endwith %}
+
+    <h1>Remove Employee</h1>
+    <form method="POST">
+        <label>Enter Employee Code:</label>
+        <input type="number" name="ecode" required>
+        <input type="submit" value="Remove Employee">
+    </form>
+    <a href="/home">Back to Home</a>
+</body>
+</html>

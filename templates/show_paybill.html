@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Paybill</title>
+    <style>
+        body{
+            background: linear-gradient(to right, #74ebd5, #acb6e5);    
+        }   
+    </style>
+</head>
+<body>
+    <h1>Paybill</h1>
+    <table border="1">
+        <tr>
+            <th>Year</th>
+            <th>Month</th>
+            <th>Employee Code</th>
+            <th>Days Worked</th>
+            <th>DA</th>
+            <th>HRA</th>
+            <th>Other Allowance</th>
+            <th>Deductions</th>
+            <th>Income Tax</th>
+            <th>Gross Salary</th>
+            <th>Net Salary</th>
+        </tr>
+        {% for row in paybill %}
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+            <td>{{ row[4] }}</td>
+            <td>{{ row[5] }}</td>
+            <td>{{ row[6] }}</td>
+            <td>{{ row[7] }}</td>
+            <td>{{ row[8] }}</td>
+            <td>{{ row[9] }}</td>
+            <td>{{ row[10] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <a href="/home">Back to Home</a>
+</body>
+</html>

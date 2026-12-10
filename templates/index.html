@@ -1,0 +1,64 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Employee</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body{
+            background: linear-gradient(to right, #74ebd5, #acb6e5);    
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            width: 300px;
+            margin: 10px auto;
+            background-color: white;
+        }
+        input,label,button{
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 align="center">Add Employee</h1>
+        <form action="/add" method="POST">
+            <label for="ecode">Employee Code:</label>
+            <input type="number" name="ecode" required><br>
+            <label for="fname">First Name:</label>
+            <input type="text" name="fname" required><br>
+            <label for="lname">Last Name:</label>
+            <input type="text" name="lname" required><br>
+            <label for="designation">Designation:</label>
+            <input type="text" name="designation" required><br>
+            <label for="gender">Gender:</label>
+            <input type="text" name="gender" required><br>
+            <label for="dob">Date of Birth:</label>
+            <input type="date" name="dob" required><br>
+            <label for="doj">Date of Joining:</label>
+            <input type="date" name="doj" required><br>
+            <label for="mobile">Mobile Number:</label>
+            <input type="text" name="mobile" required><br>
+            <label for="pan">PAN Number:</label>
+            <input type="text" name="pan" required><br>
+            <label for="bank_account">Bank Account Number:</label>
+            <input type="text" name="bank_account" required><br>
+            <label for="ifsc">IFSC Code:</label>
+            <input type="text" name="ifsc" required><br>
+            <label for="pay_level">Pay Level:</label>
+            <input type="number" name="pay_level" required><br>
+            <label for="basic_salary">Basic Salary:</label>
+            <input type="number" name="basic_salary" required><br>
+            <label for="transport_allowance">Transport Allowance:</label>
+            <input type="number" name="transport_allowance" required><br>
+            <label for="hra">Eligible for HRA (Y/N):</label>
+            <input type="text" name="hra" ><br>
+            <label for="nps">Eligible for NPS (Y/N):</label>
+            <input type="text" name="nps"><br>
+            <button type="submit">Add Employee</button>
+        </form>
+        <a href="/home">Back to Home</a>
+    </div>
+</body>
+</html>
